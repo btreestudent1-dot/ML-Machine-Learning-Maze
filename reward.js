@@ -73,5 +73,17 @@
 
 function getReward(state, action, newState) {
   // YOUR CODE GOES HERE
+  if(newState.reachGoal) return 1;
+  if(newState.hitwall) return -1;
 
+  let progress = state.distToGoal = newState.distToGoal;
+
+
+
+
+  if(progress > 0) {
+    return 0.01;
+  }
+  
+  return -0.01;
 }

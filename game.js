@@ -12,29 +12,27 @@
 
 const ROWS      = 10;
 const COLS      = 10;
-const CELL_SIZE = 48;
+const CELL_SIZE = 60;
 
 // The maze grid.
 // 0 = open path the agent can walk on
 // 1 = wall the agent cannot pass through
-//
-// Open areas are intentional -- rows 2 and 4 are wide open
-// so the agent has room to explore before learning.
 const MAZE = [
-  [0, 0, 0, 0, 1, 0, 0, 0, 0, 0],   // row 0
-  [0, 1, 1, 0, 1, 0, 1, 1, 1, 0],   // row 1
-  [0, 0, 0, 0, 0, 0, 0, 0, 1, 0],   // row 2  -- wide open area
-  [1, 1, 0, 1, 1, 1, 0, 0, 1, 0],   // row 3
-  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],   // row 4  -- completely open
-  [0, 1, 1, 1, 0, 1, 1, 1, 0, 1],   // row 5
-  [0, 0, 0, 1, 0, 0, 0, 1, 0, 0],   // row 6
-  [0, 1, 0, 1, 1, 0, 0, 0, 0, 0],   // row 7  -- open right side
-  [0, 1, 0, 0, 0, 0, 1, 1, 1, 0],   // row 8
-  [0, 0, 0, 1, 0, 0, 0, 0, 0, 0],   // row 9
+  [0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+  [0, 0, 0, 1, 1, 1, 1, 1, 1, 0],
+  [1, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+  [0, 1, 1, 1, 1, 1, 1, 1, 1, 0],
+  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
 ];
 
+// The agent starts at the top-left and must reach the bottom-right
 const START = { row: 0, col: 0 };
-const GOAL  = { row: 9, col: 9 };
+const GOAL  = { row: ROWS -1, col: COLS - 1};
 
 
 // ============================================================

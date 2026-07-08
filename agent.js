@@ -30,7 +30,7 @@ let qTable = Array.from(
 const ALPHA         = 0.1;    // learning rate: how much to update on each step (0 to 1)
 const GAMMA         = 0.9;    // discount factor: how much future rewards matter (0 to 1)
 const EPSILON_START = 1.0;    // starting exploration rate (1.0 = fully random at first)
-const EPSILON_MIN   = 0.05;   // minimum exploration rate (always explore a little)
+const EPSILON_MIN   = 0.7;   // minimum exploration rate (always explore a little)
 const EPSILON_DECAY = 0.995;  // how fast exploration decreases each episode
 
 const MAX_STEPS = 200;        // maximum steps before an episode is cut short
